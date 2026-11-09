@@ -13,7 +13,7 @@ from mininet.log import setLogLevel
 from topo import setup_network
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, 'results')
+OUT = os.environ.get('CN_RESULTS', os.path.join(HERE, 'results'))
 RAW = os.path.join(OUT, 'raw')
 SUMMARY = os.path.join(OUT, 'summary.csv')
 DST = '10.0.3.10'

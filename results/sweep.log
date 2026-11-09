@@ -1,0 +1,759 @@
+63 runs to do, about 69 minutes
+
+##### [1/63] reno rtt=20 loss=0 buf=1 run=1 #####
+
+=== single_reno_rtt20_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.535
+utilization      0.954
+retransmits      229
+base_rtt_ms      21.6
+mean_rtt_ms      30.97
+queue_delay_ms   9.37
+samples          1209
+
+##### [2/63] cubic rtt=20 loss=0 buf=1 run=1 #####
+
+=== single_cubic_rtt20_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.536
+utilization      0.954
+retransmits      128
+base_rtt_ms      21.9
+mean_rtt_ms      33.98
+queue_delay_ms   12.08
+samples          1209
+
+##### [3/63] bbr rtt=20 loss=0 buf=1 run=1 #####
+
+=== single_bbr_rtt20_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.388
+utilization      0.939
+retransmits      170
+base_rtt_ms      21.75
+mean_rtt_ms      30.5
+queue_delay_ms   8.75
+samples          1207
+
+##### [4/63] reno rtt=50 loss=0 buf=1 run=1 #####
+
+=== single_reno_rtt50_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.531
+utilization      0.953
+retransmits      109
+base_rtt_ms      52.8
+mean_rtt_ms      77.79
+queue_delay_ms   24.99
+samples          1214
+
+##### [5/63] cubic rtt=50 loss=0 buf=1 run=1 #####
+
+=== single_cubic_rtt50_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.533
+utilization      0.953
+retransmits      140
+base_rtt_ms      53.85
+mean_rtt_ms      88.33
+queue_delay_ms   34.48
+samples          1215
+
+##### [6/63] bbr rtt=50 loss=0 buf=1 run=1 #####
+
+=== single_bbr_rtt50_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.347
+utilization      0.935
+retransmits      92
+base_rtt_ms      53.2
+mean_rtt_ms      59.04
+queue_delay_ms   5.84
+samples          1212
+
+##### [7/63] reno rtt=100 loss=0 buf=1 run=1 #####
+
+=== single_reno_rtt100_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.495
+utilization      0.949
+retransmits      173
+base_rtt_ms      104.5
+mean_rtt_ms      152.26
+queue_delay_ms   47.76
+samples          1224
+
+##### [8/63] cubic rtt=100 loss=0 buf=1 run=1 #####
+
+=== single_cubic_rtt100_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.455
+utilization      0.945
+retransmits      88
+base_rtt_ms      104.5
+mean_rtt_ms      170.57
+queue_delay_ms   66.07
+samples          1224
+
+##### [9/63] bbr rtt=100 loss=0 buf=1 run=1 #####
+
+=== single_bbr_rtt100_loss0_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.219
+utilization      0.922
+retransmits      176
+base_rtt_ms      105.5
+mean_rtt_ms      111.85
+queue_delay_ms   6.35
+samples          1221
+
+##### [10/63] reno rtt=50 loss=2 buf=1 run=1 #####
+
+=== single_reno_rtt50_loss2_buf1_run1 ===
+duration_s       60
+throughput_mbps  1.818
+utilization      0.182
+retransmits      193
+base_rtt_ms      52.55
+mean_rtt_ms      55.07
+queue_delay_ms   2.52
+samples          1221
+
+##### [11/63] cubic rtt=50 loss=2 buf=1 run=1 #####
+
+=== single_cubic_rtt50_loss2_buf1_run1 ===
+duration_s       60
+throughput_mbps  1.632
+utilization      0.163
+retransmits      169
+base_rtt_ms      54.65
+mean_rtt_ms      56.11
+queue_delay_ms   1.46
+samples          1218
+
+##### [12/63] bbr rtt=50 loss=2 buf=1 run=1 #####
+
+=== single_bbr_rtt50_loss2_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.332
+utilization      0.933
+retransmits      1115
+base_rtt_ms      52.4
+mean_rtt_ms      59.41
+queue_delay_ms   7.01
+samples          1230
+
+##### [13/63] reno rtt=50 loss=5 buf=1 run=1 #####
+
+=== single_reno_rtt50_loss5_buf1_run1 ===
+duration_s       60
+throughput_mbps  1.083
+utilization      0.108
+retransmits      281
+base_rtt_ms      52.8
+mean_rtt_ms      56.69
+queue_delay_ms   3.89
+samples          1231
+
+##### [14/63] cubic rtt=50 loss=5 buf=1 run=1 #####
+
+=== single_cubic_rtt50_loss5_buf1_run1 ===
+duration_s       60
+throughput_mbps  0.913
+utilization      0.091
+retransmits      254
+base_rtt_ms      53.5
+mean_rtt_ms      57.29
+queue_delay_ms   3.79
+samples          1228
+
+##### [15/63] bbr rtt=50 loss=5 buf=1 run=1 #####
+
+=== single_bbr_rtt50_loss5_buf1_run1 ===
+duration_s       60
+throughput_mbps  9.217
+utilization      0.922
+retransmits      2661
+base_rtt_ms      52.95
+mean_rtt_ms      55.01
+queue_delay_ms   2.06
+samples          1213
+
+##### [16/63] reno rtt=50 loss=0 buf=0.5 run=1 #####
+
+=== single_reno_rtt50_loss0_buf0.5_run1 ===
+duration_s       60
+throughput_mbps  9.09
+utilization      0.909
+retransmits      93
+base_rtt_ms      53.75
+mean_rtt_ms      60.02
+queue_delay_ms   6.27
+samples          1213
+
+##### [17/63] cubic rtt=50 loss=0 buf=0.5 run=1 #####
+
+=== single_cubic_rtt50_loss0_buf0.5_run1 ===
+duration_s       60
+throughput_mbps  9.53
+utilization      0.953
+retransmits      38
+base_rtt_ms      53.05
+mean_rtt_ms      65.99
+queue_delay_ms   12.94
+samples          1213
+
+##### [18/63] bbr rtt=50 loss=0 buf=0.5 run=1 #####
+
+=== single_bbr_rtt50_loss0_buf0.5_run1 ===
+duration_s       60
+throughput_mbps  9.341
+utilization      0.934
+retransmits      204
+base_rtt_ms      53.05
+mean_rtt_ms      58.86
+queue_delay_ms   5.81
+samples          1214
+
+##### [19/63] reno rtt=50 loss=0 buf=2 run=1 #####
+
+=== single_reno_rtt50_loss0_buf2_run1 ===
+duration_s       60
+throughput_mbps  9.535
+utilization      0.954
+retransmits      142
+base_rtt_ms      53.6
+mean_rtt_ms      115.63
+queue_delay_ms   62.03
+samples          1214
+
+##### [20/63] cubic rtt=50 loss=0 buf=2 run=1 #####
+
+=== single_cubic_rtt50_loss0_buf2_run1 ===
+duration_s       60
+throughput_mbps  9.537
+utilization      0.954
+retransmits      67
+base_rtt_ms      52.4
+mean_rtt_ms      128.34
+queue_delay_ms   75.94
+samples          1215
+
+##### [21/63] bbr rtt=50 loss=0 buf=2 run=1 #####
+
+=== single_bbr_rtt50_loss0_buf2_run1 ===
+duration_s       60
+throughput_mbps  9.349
+utilization      0.935
+retransmits      16
+base_rtt_ms      53.1
+mean_rtt_ms      60.75
+queue_delay_ms   7.65
+samples          1212
+
+##### [22/63] reno rtt=20 loss=0 buf=1 run=2 #####
+
+=== single_reno_rtt20_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.55
+utilization      0.955
+retransmits      245
+base_rtt_ms      21.85
+mean_rtt_ms      30.9
+queue_delay_ms   9.05
+samples          1207
+
+##### [23/63] cubic rtt=20 loss=0 buf=1 run=2 #####
+
+=== single_cubic_rtt20_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.556
+utilization      0.956
+retransmits      105
+base_rtt_ms      21.25
+mean_rtt_ms      34.03
+queue_delay_ms   12.78
+samples          1208
+
+##### [24/63] bbr rtt=20 loss=0 buf=1 run=2 #####
+
+=== single_bbr_rtt20_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.413
+utilization      0.941
+retransmits      101
+base_rtt_ms      22.0
+mean_rtt_ms      29.77
+queue_delay_ms   7.77
+samples          1208
+
+##### [25/63] reno rtt=50 loss=0 buf=1 run=2 #####
+
+=== single_reno_rtt50_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.476
+utilization      0.948
+retransmits      119
+base_rtt_ms      52.65
+mean_rtt_ms      76.81
+queue_delay_ms   24.16
+samples          1213
+
+##### [26/63] cubic rtt=50 loss=0 buf=1 run=2 #####
+
+=== single_cubic_rtt50_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.535
+utilization      0.954
+retransmits      134
+base_rtt_ms      52.75
+mean_rtt_ms      89.26
+queue_delay_ms   36.51
+samples          1214
+
+##### [27/63] bbr rtt=50 loss=0 buf=1 run=2 #####
+
+=== single_bbr_rtt50_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.348
+utilization      0.935
+retransmits      93
+base_rtt_ms      53.0
+mean_rtt_ms      58.92
+queue_delay_ms   5.92
+samples          1213
+
+##### [28/63] reno rtt=100 loss=0 buf=1 run=2 #####
+
+=== single_reno_rtt100_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.495
+utilization      0.949
+retransmits      172
+base_rtt_ms      104.0
+mean_rtt_ms      152.13
+queue_delay_ms   48.13
+samples          1224
+
+##### [29/63] cubic rtt=100 loss=0 buf=1 run=2 #####
+
+=== single_cubic_rtt100_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.494
+utilization      0.949
+retransmits      235
+base_rtt_ms      103.5
+mean_rtt_ms      171.15
+queue_delay_ms   67.65
+samples          1225
+
+##### [30/63] bbr rtt=100 loss=0 buf=1 run=2 #####
+
+=== single_bbr_rtt100_loss0_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.257
+utilization      0.926
+retransmits      165
+base_rtt_ms      106.0
+mean_rtt_ms      110.64
+queue_delay_ms   4.64
+samples          1222
+
+##### [31/63] reno rtt=50 loss=2 buf=1 run=2 #####
+
+=== single_reno_rtt50_loss2_buf1_run2 ===
+duration_s       60
+throughput_mbps  1.72
+utilization      0.172
+retransmits      184
+base_rtt_ms      52.7
+mean_rtt_ms      55.03
+queue_delay_ms   2.33
+samples          1218
+
+##### [32/63] cubic rtt=50 loss=2 buf=1 run=2 #####
+
+=== single_cubic_rtt50_loss2_buf1_run2 ===
+duration_s       60
+throughput_mbps  1.737
+utilization      0.174
+retransmits      207
+base_rtt_ms      54.4
+mean_rtt_ms      55.55
+queue_delay_ms   1.15
+samples          1217
+
+##### [33/63] bbr rtt=50 loss=2 buf=1 run=2 #####
+
+=== single_bbr_rtt50_loss2_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.333
+utilization      0.933
+retransmits      1039
+base_rtt_ms      52.8
+mean_rtt_ms      59.4
+queue_delay_ms   6.6
+samples          1212
+
+##### [34/63] reno rtt=50 loss=5 buf=1 run=2 #####
+
+=== single_reno_rtt50_loss5_buf1_run2 ===
+duration_s       60
+throughput_mbps  1.078
+utilization      0.108
+retransmits      273
+base_rtt_ms      55.0
+mean_rtt_ms      57.26
+queue_delay_ms   2.26
+samples          1216
+
+##### [35/63] cubic rtt=50 loss=5 buf=1 run=2 #####
+
+=== single_cubic_rtt50_loss5_buf1_run2 ===
+duration_s       60
+throughput_mbps  0.96
+utilization      0.096
+retransmits      241
+base_rtt_ms      54.4
+mean_rtt_ms      57.43
+queue_delay_ms   3.03
+samples          1229
+
+##### [36/63] bbr rtt=50 loss=5 buf=1 run=2 #####
+
+=== single_bbr_rtt50_loss5_buf1_run2 ===
+duration_s       60
+throughput_mbps  9.191
+utilization      0.919
+retransmits      2506
+base_rtt_ms      53.35
+mean_rtt_ms      55.12
+queue_delay_ms   1.77
+samples          1213
+
+##### [37/63] reno rtt=50 loss=0 buf=0.5 run=2 #####
+
+=== single_reno_rtt50_loss0_buf0.5_run2 ===
+duration_s       60
+throughput_mbps  9.08
+utilization      0.908
+retransmits      99
+base_rtt_ms      51.95
+mean_rtt_ms      59.89
+queue_delay_ms   7.94
+samples          1214
+
+##### [38/63] cubic rtt=50 loss=0 buf=0.5 run=2 #####
+
+=== single_cubic_rtt50_loss0_buf0.5_run2 ===
+duration_s       60
+throughput_mbps  9.535
+utilization      0.954
+retransmits      98
+base_rtt_ms      53.65
+mean_rtt_ms      66.38
+queue_delay_ms   12.73
+samples          1213
+
+##### [39/63] bbr rtt=50 loss=0 buf=0.5 run=2 #####
+
+=== single_bbr_rtt50_loss0_buf0.5_run2 ===
+duration_s       60
+throughput_mbps  9.345
+utilization      0.935
+retransmits      206
+base_rtt_ms      52.85
+mean_rtt_ms      59.0
+queue_delay_ms   6.15
+samples          1214
+
+##### [40/63] reno rtt=50 loss=0 buf=2 run=2 #####
+
+=== single_reno_rtt50_loss0_buf2_run2 ===
+duration_s       60
+throughput_mbps  9.537
+utilization      0.954
+retransmits      138
+base_rtt_ms      52.1
+mean_rtt_ms      115.74
+queue_delay_ms   63.64
+samples          1214
+
+##### [41/63] cubic rtt=50 loss=0 buf=2 run=2 #####
+
+=== single_cubic_rtt50_loss0_buf2_run2 ===
+duration_s       60
+throughput_mbps  9.537
+utilization      0.954
+retransmits      29
+base_rtt_ms      52.9
+mean_rtt_ms      127.86
+queue_delay_ms   74.96
+samples          1215
+
+##### [42/63] bbr rtt=50 loss=0 buf=2 run=2 #####
+
+=== single_bbr_rtt50_loss0_buf2_run2 ===
+duration_s       60
+throughput_mbps  9.345
+utilization      0.935
+retransmits      11
+base_rtt_ms      52.9
+mean_rtt_ms      59.75
+queue_delay_ms   6.85
+samples          1213
+
+##### [43/63] reno rtt=20 loss=0 buf=1 run=3 #####
+
+=== single_reno_rtt20_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.549
+utilization      0.955
+retransmits      240
+base_rtt_ms      21.9
+mean_rtt_ms      30.92
+queue_delay_ms   9.02
+samples          1209
+
+##### [44/63] cubic rtt=20 loss=0 buf=1 run=3 #####
+
+=== single_cubic_rtt20_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.557
+utilization      0.956
+retransmits      103
+base_rtt_ms      21.35
+mean_rtt_ms      34.03
+queue_delay_ms   12.68
+samples          1208
+
+##### [45/63] bbr rtt=20 loss=0 buf=1 run=3 #####
+
+=== single_bbr_rtt20_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.415
+utilization      0.942
+retransmits      114
+base_rtt_ms      21.8
+mean_rtt_ms      29.63
+queue_delay_ms   7.83
+samples          1208
+
+##### [46/63] reno rtt=50 loss=0 buf=1 run=3 #####
+
+=== single_reno_rtt50_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.537
+utilization      0.954
+retransmits      106
+base_rtt_ms      54.2
+mean_rtt_ms      77.72
+queue_delay_ms   23.52
+samples          1213
+
+##### [47/63] cubic rtt=50 loss=0 buf=1 run=3 #####
+
+=== single_cubic_rtt50_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.537
+utilization      0.954
+retransmits      27
+base_rtt_ms      53.1
+mean_rtt_ms      88.55
+queue_delay_ms   35.45
+samples          1214
+
+##### [48/63] bbr rtt=50 loss=0 buf=1 run=3 #####
+
+=== single_bbr_rtt50_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.346
+utilization      0.935
+retransmits      93
+base_rtt_ms      53.75
+mean_rtt_ms      58.81
+queue_delay_ms   5.06
+samples          1213
+
+##### [49/63] reno rtt=100 loss=0 buf=1 run=3 #####
+
+=== single_reno_rtt100_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.492
+utilization      0.949
+retransmits      173
+base_rtt_ms      103.0
+mean_rtt_ms      152.04
+queue_delay_ms   49.04
+samples          1224
+
+##### [50/63] cubic rtt=100 loss=0 buf=1 run=3 #####
+
+=== single_cubic_rtt100_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.493
+utilization      0.949
+retransmits      78
+base_rtt_ms      103.0
+mean_rtt_ms      171.1
+queue_delay_ms   68.1
+samples          1225
+
+##### [51/63] bbr rtt=100 loss=0 buf=1 run=3 #####
+
+=== single_bbr_rtt100_loss0_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.261
+utilization      0.926
+retransmits      168
+base_rtt_ms      106.5
+mean_rtt_ms      110.9
+queue_delay_ms   4.4
+samples          1221
+
+##### [52/63] reno rtt=50 loss=2 buf=1 run=3 #####
+
+=== single_reno_rtt50_loss2_buf1_run3 ===
+duration_s       60
+throughput_mbps  1.674
+utilization      0.167
+retransmits      184
+base_rtt_ms      52.85
+mean_rtt_ms      55.44
+queue_delay_ms   2.59
+samples          1230
+
+##### [53/63] cubic rtt=50 loss=2 buf=1 run=3 #####
+
+=== single_cubic_rtt50_loss2_buf1_run3 ===
+duration_s       60
+throughput_mbps  1.551
+utilization      0.155
+retransmits      171
+base_rtt_ms      52.8
+mean_rtt_ms      55.35
+queue_delay_ms   2.55
+samples          1213
+
+##### [54/63] bbr rtt=50 loss=2 buf=1 run=3 #####
+
+=== single_bbr_rtt50_loss2_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.338
+utilization      0.934
+retransmits      1076
+base_rtt_ms      53.2
+mean_rtt_ms      59.2
+queue_delay_ms   6.0
+samples          1212
+
+##### [55/63] reno rtt=50 loss=5 buf=1 run=3 #####
+
+=== single_reno_rtt50_loss5_buf1_run3 ===
+duration_s       60
+throughput_mbps  0.952
+utilization      0.095
+retransmits      291
+base_rtt_ms      53.9
+mean_rtt_ms      57.89
+queue_delay_ms   3.99
+samples          1229
+
+##### [56/63] cubic rtt=50 loss=5 buf=1 run=3 #####
+
+=== single_cubic_rtt50_loss5_buf1_run3 ===
+duration_s       60
+throughput_mbps  0.744
+utilization      0.074
+retransmits      235
+base_rtt_ms      53.2
+mean_rtt_ms      58.18
+queue_delay_ms   4.98
+samples          1229
+
+##### [57/63] bbr rtt=50 loss=5 buf=1 run=3 #####
+
+=== single_bbr_rtt50_loss5_buf1_run3 ===
+duration_s       60
+throughput_mbps  9.233
+utilization      0.923
+retransmits      2692
+base_rtt_ms      52.9
+mean_rtt_ms      55.04
+queue_delay_ms   2.14
+samples          1212
+
+##### [58/63] reno rtt=50 loss=0 buf=0.5 run=3 #####
+
+=== single_reno_rtt50_loss0_buf0.5_run3 ===
+duration_s       60
+throughput_mbps  9.089
+utilization      0.909
+retransmits      90
+base_rtt_ms      53.1
+mean_rtt_ms      60.05
+queue_delay_ms   6.95
+samples          1214
+
+##### [59/63] cubic rtt=50 loss=0 buf=0.5 run=3 #####
+
+=== single_cubic_rtt50_loss0_buf0.5_run3 ===
+duration_s       60
+throughput_mbps  9.537
+utilization      0.954
+retransmits      92
+base_rtt_ms      53.0
+mean_rtt_ms      66.56
+queue_delay_ms   13.56
+samples          1213
+
+##### [60/63] bbr rtt=50 loss=0 buf=0.5 run=3 #####
+
+=== single_bbr_rtt50_loss0_buf0.5_run3 ===
+duration_s       60
+throughput_mbps  9.345
+utilization      0.934
+retransmits      206
+base_rtt_ms      52.8
+mean_rtt_ms      58.93
+queue_delay_ms   6.13
+samples          1213
+
+##### [61/63] reno rtt=50 loss=0 buf=2 run=3 #####
+
+=== single_reno_rtt50_loss0_buf2_run3 ===
+duration_s       60
+throughput_mbps  9.537
+utilization      0.954
+retransmits      138
+base_rtt_ms      52.65
+mean_rtt_ms      115.72
+queue_delay_ms   63.07
+samples          1214
+
+##### [62/63] cubic rtt=50 loss=0 buf=2 run=3 #####
+
+=== single_cubic_rtt50_loss0_buf2_run3 ===
+duration_s       60
+throughput_mbps  9.534
+utilization      0.953
+retransmits      29
+base_rtt_ms      53.45
+mean_rtt_ms      127.9
+queue_delay_ms   74.45
+samples          1215
+
+##### [63/63] bbr rtt=50 loss=0 buf=2 run=3 #####
+
+=== single_bbr_rtt50_loss0_buf2_run3 ===
+duration_s       60
+throughput_mbps  9.345
+utilization      0.934
+retransmits      10
+base_rtt_ms      53.15
+mean_rtt_ms      59.89
+queue_delay_ms   6.74
+samples          1213
+
+Done. Missing runs: 0
