@@ -1,0 +1,4 @@
+date,kernel,algo,rtt_ms,loss_pct,buf_x_bdp,run,duration_s,throughput_mbps,utilization,retransmits,base_rtt_ms,mean_rtt_ms,queue_delay_ms,samples
+2026-11-09T17:55:24,6.18.54.1-microsoft-standard-WSL2,cubic,50,0,1.0,1,10,8.467,0.847,31,53.6,90.74,37.14,214
+2026-11-09T17:55:59,6.18.54.1-microsoft-standard-WSL2,reno,50,0,1.0,1,10,9.199,0.92,107,53.4,72.23,18.83,213
+2026-11-09T17:56:15,6.18.54.1-microsoft-standard-WSL2,bbr,50,0,1.0,1,10,9.357,0.936,89,54.75,61.71,6.96,212
