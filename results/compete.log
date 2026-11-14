@@ -1,0 +1,168 @@
+15 runs to do, about 17 minutes
+
+##### [1/15] cubic vs cubic buf=1 run=1 #####
+
+=== compete_cubic-vs-cubic_rtt50_loss0_buf1_run1 ===
+tput1_mbps   4.469
+tput2_mbps   5.072
+total_mbps   9.541
+share1       0.468
+jain         0.996
+retr1        92
+retr2        97
+
+##### [2/15] cubic vs bbr buf=1 run=1 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf1_run1 ===
+tput1_mbps   1.275
+tput2_mbps   8.107
+total_mbps   9.382
+share1       0.136
+jain         0.6535
+retr1        262
+retr2        542
+
+##### [3/15] reno vs cubic buf=1 run=1 #####
+
+=== compete_reno-vs-cubic_rtt50_loss0_buf1_run1 ===
+tput1_mbps   4.477
+tput2_mbps   5.067
+total_mbps   9.543
+share1       0.469
+jain         0.9962
+retr1        98
+retr2        41
+
+##### [4/15] cubic vs bbr buf=0.5 run=1 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf0.5_run1 ===
+tput1_mbps   0.924
+tput2_mbps   8.443
+total_mbps   9.366
+share1       0.099
+jain         0.6081
+retr1        360
+retr2        864
+
+##### [5/15] cubic vs bbr buf=2 run=1 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf2_run1 ===
+tput1_mbps   3.811
+tput2_mbps   5.667
+total_mbps   9.478
+share1       0.402
+jain         0.9631
+retr1        95
+retr2        96
+
+##### [6/15] cubic vs cubic buf=1 run=2 #####
+
+=== compete_cubic-vs-cubic_rtt50_loss0_buf1_run2 ===
+tput1_mbps   4.616
+tput2_mbps   4.912
+total_mbps   9.529
+share1       0.484
+jain         0.999
+retr1        55
+retr2        34
+
+##### [7/15] cubic vs bbr buf=1 run=2 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf1_run2 ===
+tput1_mbps   1.289
+tput2_mbps   8.067
+total_mbps   9.356
+share1       0.138
+jain         0.6558
+retr1        252
+retr2        485
+
+##### [8/15] reno vs cubic buf=1 run=2 #####
+
+=== compete_reno-vs-cubic_rtt50_loss0_buf1_run2 ===
+tput1_mbps   4.068
+tput2_mbps   5.466
+total_mbps   9.534
+share1       0.427
+jain         0.9789
+retr1        98
+retr2        80
+
+##### [9/15] cubic vs bbr buf=0.5 run=2 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf0.5_run2 ===
+tput1_mbps   0.864
+tput2_mbps   8.505
+total_mbps   9.369
+share1       0.092
+jain         0.6005
+retr1        331
+retr2        907
+
+##### [10/15] cubic vs bbr buf=2 run=2 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf2_run2 ===
+tput1_mbps   4.16
+tput2_mbps   5.357
+total_mbps   9.518
+share1       0.437
+jain         0.9844
+retr1        62
+retr2        59
+
+##### [11/15] cubic vs cubic buf=1 run=3 #####
+
+=== compete_cubic-vs-cubic_rtt50_loss0_buf1_run3 ===
+tput1_mbps   5.381
+tput2_mbps   4.158
+total_mbps   9.539
+share1       0.564
+jain         0.9838
+retr1        25
+retr2        49
+
+##### [12/15] cubic vs bbr buf=1 run=3 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf1_run3 ===
+tput1_mbps   1.247
+tput2_mbps   8.105
+total_mbps   9.352
+share1       0.133
+jain         0.6502
+retr1        233
+retr2        475
+
+##### [13/15] reno vs cubic buf=1 run=3 #####
+
+=== compete_reno-vs-cubic_rtt50_loss0_buf1_run3 ===
+tput1_mbps   3.882
+tput2_mbps   5.552
+total_mbps   9.434
+share1       0.412
+jain         0.9696
+retr1        116
+retr2        119
+
+##### [14/15] cubic vs bbr buf=0.5 run=3 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf0.5_run3 ===
+tput1_mbps   0.915
+tput2_mbps   8.476
+total_mbps   9.391
+share1       0.097
+jain         0.6068
+retr1        316
+retr2        909
+
+##### [15/15] cubic vs bbr buf=2 run=3 #####
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf2_run3 ===
+tput1_mbps   4.24
+tput2_mbps   5.278
+total_mbps   9.518
+share1       0.445
+jain         0.9882
+retr1        90
+retr2        105
+
+Done. Missing runs: 0
