@@ -18,6 +18,10 @@ def load():
         return [dict(r) for r in csv.DictReader(f)]
 
 
+def label(r):
+    return '%s vs %s\n%gx BDP' % (r['flow1'], r['flow2'], float(r['buf_x_bdp']))
+
+
 def main():
     rows = load()
     names = [label(r) for r in rows]
