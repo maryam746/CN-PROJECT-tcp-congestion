@@ -13,7 +13,7 @@ from topo import setup_network
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIELDS = ['date', 'kernel', 'flow1', 'flow2', 'rtt_ms', 'loss_pct',
           'buf_x_bdp', 'run', 'duration_s', 'tput1_mbps', 'tput2_mbps',
-          'total_mbps', 'share1', 'jain', 'retr1', 'retr2']
+          'total_mbps', 'share1', 'jain', 'retr1', 'retr2', 'extra_rtt_ms']
 
 
 def jain(x1, x2):
@@ -39,13 +39,14 @@ def main():
     p.add_argument('--run', type=int, default=1)
     p.add_argument('--duration', type=int, default=60)
     p.add_argument('--results', default=os.path.join(HERE, 'results'))
+    p.add_argument('--extra-rtt', type=float, default=0)
     a = p.parse_args()
 
     setLogLevel('warning')
     raw = os.path.join(a.results, 'raw')
     os.makedirs(raw, exist_ok=True)
-    tag = 'compete_%s-vs-%s_rtt%g_loss%g_buf%g_run%d' % (
-        a.a, a.b, a.rtt, a.loss, a.buf, a.run)
+    tag = 'compete_%s-vs-%s_rtt%g_loss%g_buf%g_x%g_run%d' % (
+        a.a, a.b, a.rtt, a.loss, a.buf, a.extra_rtt, a.run)
     j1 = os.path.join(raw, tag + '_f1_iperf.json')
     j2 = os.path.join(raw, tag + '_f2_iperf.json')
     c1 = os.path.join(raw, tag + '_f1_cwnd.csv')
@@ -54,6 +55,8 @@ def main():
 
     net, hosts, routers, limit = setup_network(a.rtt, a.loss, a.buf)
     h1, h2, h3, h4 = hosts
+    if a.extra_rtt > 0:
+        h2.cmd('tc qdisc add dev h2-eth0 root netem limit 100000 delay %gms' % a.extra_rtt)
     try:
         h3.cmd('iperf3 -s -D')
         h4.cmd('iperf3 -s -D')
@@ -89,6 +92,7 @@ def main():
         'total_mbps': round(x1 + x2, 3),
         'share1': round(x1 / (x1 + x2), 3),
         'jain': round(jain(x1, x2), 4), 'retr1': retr1, 'retr2': retr2,
+        'extra_rtt_ms': a.extra_rtt,
     }
     csv_path = os.path.join(a.results, 'compete.csv')
     new = not os.path.exists(csv_path)

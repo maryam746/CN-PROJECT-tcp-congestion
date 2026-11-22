@@ -1,0 +1,90 @@
+
+=== compete_cubic-vs-cubic_rtt50_loss0_buf1_x50_run1 ===
+tput1_mbps   6.92
+tput2_mbps   2.54
+total_mbps   9.459
+share1       0.731
+jain         0.8235
+retr1        153
+retr2        56
+extra_rtt_ms 50.0
+
+=== compete_reno-vs-reno_rtt50_loss0_buf1_x50_run1 ===
+tput1_mbps   7.186
+tput2_mbps   2.318
+total_mbps   9.504
+share1       0.756
+jain         0.7921
+retr1        115
+retr2        55
+extra_rtt_ms 50.0
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf1_x50_run1 ===
+tput1_mbps   1.298
+tput2_mbps   8.083
+total_mbps   9.381
+share1       0.138
+jain         0.6565
+retr1        318
+retr2        1360
+extra_rtt_ms 50.0
+
+=== compete_cubic-vs-cubic_rtt50_loss0_buf1_x50_run2 ===
+tput1_mbps   7.007
+tput2_mbps   2.494
+total_mbps   9.501
+share1       0.737
+jain         0.8159
+retr1        78
+retr2        35
+extra_rtt_ms 50.0
+
+=== compete_reno-vs-reno_rtt50_loss0_buf1_x50_run2 ===
+tput1_mbps   7.073
+tput2_mbps   2.353
+total_mbps   9.425
+share1       0.75
+jain         0.7995
+retr1        143
+retr2        63
+extra_rtt_ms 50.0
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf1_x50_run2 ===
+tput1_mbps   1.142
+tput2_mbps   8.229
+total_mbps   9.371
+share1       0.122
+jain         0.6361
+retr1        300
+retr2        1233
+extra_rtt_ms 50.0
+
+=== compete_cubic-vs-cubic_rtt50_loss0_buf1_x50_run3 ===
+tput1_mbps   6.72
+tput2_mbps   2.821
+total_mbps   9.541
+share1       0.704
+jain         0.8569
+retr1        75
+retr2        79
+extra_rtt_ms 50.0
+
+=== compete_reno-vs-reno_rtt50_loss0_buf1_x50_run3 ===
+tput1_mbps   6.624
+tput2_mbps   2.882
+total_mbps   9.506
+share1       0.697
+jain         0.8659
+retr1        95
+retr2        53
+extra_rtt_ms 50.0
+
+=== compete_cubic-vs-bbr_rtt50_loss0_buf1_x50_run3 ===
+tput1_mbps   1.221
+tput2_mbps   8.181
+total_mbps   9.402
+share1       0.13
+jain         0.646
+retr1        301
+retr2        1202
+extra_rtt_ms 50.0
